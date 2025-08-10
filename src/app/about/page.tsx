@@ -11,7 +11,7 @@ const teamMembers = [
     hint: "portrait professional"
   },
   {
-    name: "Jane Smith",
+    name: "Pranjal Pathak",
     role: "Vice President",
     imageUrl: "https://placehold.co/400x400.png",
     bio: "Jane is an experienced event organizer and player, dedicated to creating exciting tournaments for our members.",
