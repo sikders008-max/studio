@@ -40,9 +40,9 @@ const teamMembers = [
   },
   {
     name: "David Lee",
-    role: "Events Coordinator",
+    role: "Asstt. Secretary",
     imageUrl: "https://placehold.co/400x400.png",
-    bio: "David is the mastermind behind our successful tournaments and social events.",
+    bio: "David is a dedicated member of our team, assisting with various secretarial duties.",
     hint: "portrait professional"
   },
   {
