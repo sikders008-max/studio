@@ -34,7 +34,7 @@ const teamMembers = [
   {
     name: "Kaustubh Mani Das",
     role: "Secretary",
-    imageUrl: "https://placehold.co/400x400.png",
+    imageUrl: "https://scontent.fgau1-2.fna.fbcdn.net/v/t1.6435-9/67480578_2426040137456694_3712899408057073664_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=IcjeSzasmrkQ7kNvwFP2eKQ&_nc_oc=AdnVjvHYlOvth-CtCqnJ-zKuHK2kyA0CbRkXDGHQjeKpNuzn51lYK0qxqrAK10p1Ja0&_nc_zt=23&_nc_ht=scontent.fgau1-2.fna&_nc_gid=fv4Y66kHo7BuuyOTUMsVtw&oh=00_AfVvqMZtSJYEUlMJmqgGjVk83gtE_5anp7nNX2KoP6_1rA&oe=68BFC44B",
     bio: "Kaustubh plays a vital role in our secretarial team, meticulously handling records and correspondence to support our members and activities.",
     hint: "portrait professional"
   },
