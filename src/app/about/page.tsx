@@ -7,42 +7,42 @@ const teamMembers = [
     name: "Diabakar Bharali",
     role: "President",
     imageUrl: "https://placehold.co/400x400.png",
-    bio: "A passionate badminton player for over 20 years, John leads our association with a vision for growth and community.",
+    bio: "Leading with a passion for the sport, Diabakar is dedicated to steering the association towards new heights and fostering a strong, inclusive community for all badminton lovers.",
     hint: "portrait professional"
   },
   {
     name: "Pranjal Pathak",
     role: "Vice President",
     imageUrl: "https://placehold.co/400x400.png",
-    bio: "Jane is an experienced event organizer and player, dedicated to creating exciting tournaments for our members.",
+    bio: "Pranjal brings extensive experience in both playing and event management, focusing on creating engaging and competitive opportunities for our members.",
     hint: "portrait professional"
   },
   {
     name: "Arup Kr Das",
     role: "Secretary",
     imageUrl: "https://placehold.co/400x400.png",
-    bio: "With national-level coaching certification, Peter is committed to nurturing the next generation of badminton stars.",
+    bio: "Arup is the organizational backbone of our association, managing communications and administrative duties to ensure everything runs smoothly.",
     hint: "portrait professional"
   },
   {
     name: "Mangal Das",
     role: "Treasurer",
     imageUrl: "https://placehold.co/400x400.png",
-    bio: "Mary ensures the financial health of our association, managing funds with transparency and care.",
+    bio: "With a keen eye for detail, Mangal is responsible for the financial stewardship of the association, ensuring transparency and sustainable growth.",
     hint: "portrait professional"
   },
   {
     name: "Kaustubh Mani Das",
     role: "Secretary",
     imageUrl: "https://placehold.co/400x400.png",
-    bio: "Olivia handles all our communications and keeps our records in perfect order.",
+    bio: "Kaustubh plays a vital role in our secretarial team, meticulously handling records and correspondence to support our members and activities.",
     hint: "portrait professional"
   },
   {
     name: "Kh Mainul Hoque",
     role: "Asstt. Secretary",
     imageUrl: "https://placehold.co/400x400.png",
-    bio: "David is a dedicated member of our team, assisting with various secretarial duties.",
+    bio: "Kh Mainul provides crucial support across all secretarial functions, demonstrating a strong commitment to the association's success.",
     hint: "portrait professional"
   },
 ];
