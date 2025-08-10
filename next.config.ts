@@ -21,6 +21,12 @@ const nextConfig: NextConfig = {
         hostname: 'scontent.fgau1-2.fna.fbcdn.net',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'scontent.fgau1-1.fna.fbcdn.net',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
