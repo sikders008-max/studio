@@ -45,20 +45,6 @@ const teamMembers = [
     bio: "David is a dedicated member of our team, assisting with various secretarial duties.",
     hint: "portrait professional"
   },
-  {
-    name: "Sophia Garcia",
-    role: "Junior Development Officer",
-    imageUrl: "https://placehold.co/400x400.png",
-    bio: "Sophia is passionate about bringing young talent into the sport and runs our junior programs.",
-    hint: "portrait professional"
-  },
-  {
-    name: "James Rodriguez",
-    role: "Facilities Manager",
-    imageUrl: "https://placehold.co/400x400.png",
-    bio: "James ensures our courts and facilities are always in top condition for our members.",
-    hint: "portrait professional"
-  },
 ];
 
 export default function AboutPage() {
