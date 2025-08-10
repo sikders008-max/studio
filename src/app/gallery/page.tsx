@@ -20,13 +20,6 @@ const galleryImages = [
   { src: "https://scontent.fgau1-2.fna.fbcdn.net/v/t39.30808-6/517395787_24279144671722274_5993338163141258404_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=833d8c&_nc_ohc=3sAOpn9Im4UQ7kNvwEZ276t&_nc_oc=AdnE1PTW1YtEz0rzceKCMJPyr0NbaWM8W-iacG869AMGoJJe88Mx3yDzZ1872b-o5vA&_nc_zt=23&_nc_ht=scontent.fgau1-2.fna&_nc_gid=rr1jO4W362ym0xmIH9C-xA&oh=00_AfWsrORKtBpr-Us5NICJGCxGNeqpq25S1jNnPOhizZZBDA&oe=689E1224", alt: "Player in action", hint: "badminton action" },
   { src: "https://scontent.fgau1-4.fna.fbcdn.net/v/t39.30808-6/506202381_24115031148133628_8392323696586913500_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=833d8c&_nc_ohc=D2-BiiCMbhoQ7kNvwFXrzuh&_nc_oc=Adm_Gx3TPGWWE4RKvmpbHwtm47woNZFawUiuvUMP9jN8loDf78G-CG9gKoNhwGbT-cI&_nc_zt=23&_nc_ht=scontent.fgau1-4.fna&_nc_gid=rs8TckJK-QAM-PXpUkCLRg&oh=00_AfVW-mH9Ng4aCRXj_26gH1NBod0cJQ6CJ8OgHLq5xBD9rw&oe=689E2B91", alt: "Players on court", hint: "badminton players" },
   { src: "https://scontent.fgau1-5.fna.fbcdn.net/v/t39.30808-6/504825716_24078564778446932_1817926241187916109_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Yju9p5GjM4EQ7kNvwEpyfzT&_nc_oc=AdkoV2BtEMdm7hFvbx4TQJggB70vPAXs92GETenqsneVlQSWjsSdPNcKj-R8G7sbeGg&_nc_zt=23&_nc_ht=scontent.fgau1-5.fna&_nc_gid=k2HO_kTTdcAKcHgVgZB6Qg&oh=00_AfV9ow4doOrxSGP1wM6zPqwdMJzF7yevJuSpQoipTwh0Mw&oe=689E1EB7", alt: "Players posing for a photo", hint: "badminton players" },
-  { src: "https://placehold.co/500x550.png", alt: "Junior players in a training session", hint: "badminton coaching" },
-  { src: "https://placehold.co/500x650.png", alt: "Audience watching a final match", hint: "badminton tournament" },
-  { src: "https://placehold.co/500x850.png", alt: "A player posing with a trophy", hint: "badminton winner" },
-  { src: "https://placehold.co/500x450.png", alt: "Close-up of badminton rackets", hint: "badminton equipment" },
-  { src: "https://placehold.co/500x900.png", alt: "High-angle shot of a badminton court", hint: "badminton court" },
-  { src: "https://placehold.co/500x600.png", alt: "A focused player waiting for a serve", hint: "badminton player" },
-  { src: "https://placehold.co/500x700.png", alt: "A friendly match between members", hint: "badminton community" },
 ];
 
 export default function GalleryPage() {
