@@ -20,7 +20,7 @@ const teamMembers = [
   {
     name: "Arup Kr Das",
     role: "Secretary",
-    imageUrl: "https://placehold.co/400x400.png",
+    imageUrl: "https://scontent.fgau1-1.fna.fbcdn.net/v/t39.30808-6/530697919_1978162906363919_8878445364602272561_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=127cfc&_nc_ohc=jPhAcXYbJMoQ7kNvwEhWLhj&_nc_oc=AdkctLwp5uSfFppCr57I23CB-ph8QOGWTnGfq6wb-gE1FlVYM0UbaCFKFcaXPluUdqw&_nc_zt=23&_nc_ht=scontent.fgau1-1.fna&_nc_gid=Z6IBRNCttaxCKiSQco7WPA&oh=00_AfWZ19Sd1P1GAfXsbd4fHgjZElYKJ9Mr8RbsgPpvvMb29w&oe=689E24E2",
     bio: "Arup is the organizational backbone of our association, managing communications and administrative duties to ensure everything runs smoothly.",
     hint: "portrait professional"
   },
