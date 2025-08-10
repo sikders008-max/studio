@@ -33,6 +33,12 @@ const nextConfig: NextConfig = {
         hostname: 'scontent.fgau1-4.fna.fbcdn.net',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'www.collegebatch.com',
+        port: '',
+        pathname: '/**',
       }
     ],
   },

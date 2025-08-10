@@ -61,7 +61,7 @@ export default function AboutPage() {
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="relative aspect-video rounded-lg overflow-hidden shadow-lg">
             <Image
-              src="https://placehold.co/600x400.png"
+              src="https://www.collegebatch.com/static/clg-gallery/barpeta-girls-college-barpeta-328509.jpg"
               alt="Group of badminton players"
               fill
               className="object-cover"
