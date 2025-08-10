@@ -21,3 +21,6 @@ export function ShuttlecockIcon(props: SVGProps<SVGSVGElement>) {
       <path d="M7 3l3 3-3 3" />
       <path d="M18 20l-3-3 3-3" />
       <path d="M12 12m-2 0a2 2 0 1 0 4 0a2 2 0 1 0-4 0" fill="currentColor" />
+    </svg>
+  );
+}
