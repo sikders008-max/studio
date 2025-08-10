@@ -121,4 +121,37 @@ export default function Home() {
                   <CardContent>
                     <p className="text-muted-foreground">{feature.description}</p>
                   </CardContent>
-                </Card
+                </Card>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section id="gallery-preview" className="py-16 md:py-24 bg-background">
+            <div className="container mx-auto px-4">
+                <h2 className="section-title mb-12">From Our Gallery</h2>
+                <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div className="group relative aspect-square overflow-hidden rounded-lg shadow-lg">
+                        <Image src="https://placehold.co/500x500.png" alt="Gallery image 1" fill className="object-cover transition-transform duration-300 group-hover:scale-110" data-ai-hint="badminton action" />
+                    </div>
+                    <div className="group relative aspect-square overflow-hidden rounded-lg shadow-lg">
+                        <Image src="https://placehold.co/500x500.png" alt="Gallery image 2" fill className="object-cover transition-transform duration-300 group-hover:scale-110" data-ai-hint="badminton team" />
+                    </div>
+                    <div className="group relative aspect-square overflow-hidden rounded-lg shadow-lg">
+                        <Image src="https://placehold.co/500x500.png" alt="Gallery image 3" fill className="object-cover transition-transform duration-300 group-hover:scale-110" data-ai-hint="badminton serve" />
+                    </div>
+                    <div className="group relative aspect-square overflow-hidden rounded-lg shadow-lg">
+                        <Image src="https://placehold.co/500x500.png" alt="Gallery image 4" fill className="object-cover transition-transform duration-300 group-hover:scale-110" data-ai-hint="badminton court" />
+                    </div>
+                </div>
+                <div className="text-center mt-12">
+                    <Button asChild size="lg">
+                        <Link href="/gallery">View Full Gallery</Link>
+                    </Button>
+                </div>
+            </div>
+        </section>
+      </main>
+    </div>
+  );
+}
