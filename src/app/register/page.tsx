@@ -22,8 +22,8 @@ import { CalendarIcon } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { format } from "date-fns"
 import { useToast } from "@/hooks/use-toast"
-import { ShuttlecockIcon } from "@/components/icons/shuttlecock-icon"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+import { Logo } from "@/components/icons/logo"
 
 const formSchema = z.object({
   fullName: z.string().min(2, "Full name must be at least 2 characters."),
@@ -71,7 +71,7 @@ export default function RegisterPage() {
         <Card className="max-w-4xl mx-auto shadow-xl">
             <CardHeader className="text-center">
                  <div className="flex items-center justify-center mb-4">
-                    <ShuttlecockIcon className="h-10 w-10 text-primary mr-3" />
+                    <Logo className="h-12 text-primary mr-3" />
                     <CardTitle className="section-title">Student Registration</CardTitle>
                 </div>
                 <CardDescription className="text-lg text-muted-foreground">

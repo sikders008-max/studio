@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { FlipCard } from "@/components/flip-card";
 import { Card, CardContent } from "@/components/ui/card";
-import { ShuttlecockIcon } from "@/components/icons/shuttlecock-icon";
+import { Logo } from "@/components/icons/logo";
 
 const teamMembers = [
   {
@@ -70,7 +70,7 @@ export default function AboutPage() {
 
       <section>
         <div className="flex items-center justify-center mb-12">
-            <ShuttlecockIcon className="h-10 w-10 text-primary mr-3" />
+            <Logo className="h-10 w-auto text-primary mr-3" />
             <h2 className="section-title">Meet the Team</h2>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">

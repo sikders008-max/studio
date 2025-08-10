@@ -3,8 +3,8 @@
 
 import { Mail, MapPin, Phone, User, Building } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { ShuttlecockIcon } from "@/components/icons/shuttlecock-icon";
 import { Separator } from "@/components/ui/separator";
+import { Logo } from "@/components/icons/logo";
 
 const coaches = [
   {
@@ -35,7 +35,7 @@ export default function ContactPage() {
     <div className="container mx-auto px-4 py-16">
       <header className="text-center mb-16">
         <div className="flex items-center justify-center mb-4">
-            <ShuttlecockIcon className="h-10 w-10 text-primary mr-3" />
+            <Logo className="h-10 text-primary mr-3" />
             <h1 className="section-title">Get In Touch</h1>
         </div>
         <p className="mt-4 max-w-3xl mx-auto text-lg text-muted-foreground">

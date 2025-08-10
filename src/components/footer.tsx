@@ -1,6 +1,6 @@
 import Link from "next/link"
 import { Facebook, Twitter, Instagram } from "lucide-react"
-import { ShuttlecockIcon } from "./icons/shuttlecock-icon"
+import { Logo } from "./icons/logo"
 import { Button } from "./ui/button"
 
 export default function Footer() {
@@ -8,12 +8,9 @@ export default function Footer() {
     <footer className="bg-secondary/70">
       <div className="container mx-auto px-4 py-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
-          <div>
+          <div className="flex flex-col items-center md:items-start">
             <Link href="/" className="inline-flex items-center space-x-2 mb-4">
-              <ShuttlecockIcon className="h-8 w-8 text-primary" />
-              <span className="font-bold text-lg font-headline">
-                Barpeta Badminton Association
-              </span>
+              <Logo className="h-12 text-primary" />
             </Link>
             <p className="text-muted-foreground text-sm">
               Promoting excellence and community in badminton since 2024.
