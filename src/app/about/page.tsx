@@ -4,7 +4,7 @@ import { Card, CardContent } from "@/components/ui/card";
 
 const teamMembers = [
   {
-    name: "John Doe",
+    name: "Diabakar Bharali",
     role: "President",
     imageUrl: "https://placehold.co/400x400.png",
     bio: "A passionate badminton player for over 20 years, John leads our association with a vision for growth and community.",
