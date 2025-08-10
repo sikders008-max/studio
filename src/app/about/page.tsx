@@ -27,7 +27,7 @@ const teamMembers = [
   {
     name: "Mangal Das",
     role: "Treasurer",
-    imageUrl: "https://placehold.co/400x400.png",
+    imageUrl: "https://scontent.fgau1-5.fna.fbcdn.net/v/t39.30808-6/416330586_1526279844609339_667274811936907041_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=oH72_MSO2S0Q7kNvwG1sKnb&_nc_oc=AdmPrEb0I--eYeJcdRaZXkfFSEYcWEu8QTh5r5iG7jQG2cCuY_3tBEsY4FiLGP8It-c&_nc_zt=23&_nc_ht=scontent.fgau1-5.fna&_nc_gid=Jpn8K_W8xHUFNaMb_BqrXA&oh=00_AfXhNQZs-RVhcnlUOjkl6TdSU3WAA18Ca9usV89iYISKqQ&oe=689E39A3",
     bio: "With a keen eye for detail, Mangal is responsible for the financial stewardship of the association, ensuring transparency and sustainable growth.",
     hint: "portrait professional"
   },
