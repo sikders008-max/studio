@@ -32,7 +32,7 @@ const teamMembers = [
     hint: "portrait professional"
   },
   {
-    name: "Olivia Brown",
+    name: "Kaustubh Mani Das",
     role: "Secretary",
     imageUrl: "https://placehold.co/400x400.png",
     bio: "Olivia handles all our communications and keeps our records in perfect order.",
