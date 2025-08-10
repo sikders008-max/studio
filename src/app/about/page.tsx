@@ -39,7 +39,7 @@ const teamMembers = [
     hint: "portrait professional"
   },
   {
-    name: "David Lee",
+    name: "Kh Mainul Hoque",
     role: "Asstt. Secretary",
     imageUrl: "https://placehold.co/400x400.png",
     bio: "David is a dedicated member of our team, assisting with various secretarial duties.",
