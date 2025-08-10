@@ -128,7 +128,7 @@ export default function Home() {
                 <h2 className="section-title mb-12">From Our Gallery</h2>
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                     <div className="group relative aspect-square overflow-hidden rounded-lg shadow-lg">
-                        <Image src="https://placehold.co/500x500.png" alt="Gallery image 1" fill className="object-cover transition-transform duration-300 group-hover:scale-110" data-ai-hint="badminton action" />
+                        <Image src="https://scontent.fgau1-2.fna.fbcdn.net/v/t39.30808-6/524644760_1193378292803957_1479301480695491948_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=833d8c&_nc_ohc=VmUxJhG-tFQQ7kNvwEEAWj_&_nc_oc=Adle7F8fOadhnsi1S8QYnUAQjYOjOizdjQ4m76UJvuUsWn7SiOctQLATh9Jwx2NoSUA&_nc_zt=23&_nc_ht=scontent.fgau1-2.fna&_nc_gid=4_gJq68ShEvxvJ3JEBFN9w&oh=00_AfWI-let16KGtTCH0DYEfYHGgcWCxGEufc6VdgWsGSXdzA&oe=689E2756" alt="Gallery image 1" fill className="object-cover transition-transform duration-300 group-hover:scale-110" data-ai-hint="badminton action" />
                     </div>
                     <div className="group relative aspect-square overflow-hidden rounded-lg shadow-lg">
                         <Image src="https://placehold.co/500x500.png" alt="Gallery image 2" fill className="object-cover transition-transform duration-300 group-hover:scale-110" data-ai-hint="badminton team" />
