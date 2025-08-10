@@ -31,6 +31,34 @@ const teamMembers = [
     bio: "Mary ensures the financial health of our association, managing funds with transparency and care.",
     hint: "portrait professional"
   },
+  {
+    name: "Olivia Brown",
+    role: "Secretary",
+    imageUrl: "https://placehold.co/400x400.png",
+    bio: "Olivia handles all our communications and keeps our records in perfect order.",
+    hint: "portrait professional"
+  },
+  {
+    name: "David Lee",
+    role: "Events Coordinator",
+    imageUrl: "https://placehold.co/400x400.png",
+    bio: "David is the mastermind behind our successful tournaments and social events.",
+    hint: "portrait professional"
+  },
+  {
+    name: "Sophia Garcia",
+    role: "Junior Development Officer",
+    imageUrl: "https://placehold.co/400x400.png",
+    bio: "Sophia is passionate about bringing young talent into the sport and runs our junior programs.",
+    hint: "portrait professional"
+  },
+  {
+    name: "James Rodriguez",
+    role: "Facilities Manager",
+    imageUrl: "https://placehold.co/400x400.png",
+    bio: "James ensures our courts and facilities are always in top condition for our members.",
+    hint: "portrait professional"
+  },
 ];
 
 export default function AboutPage() {
