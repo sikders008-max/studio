@@ -43,7 +43,7 @@ export default function Home() {
             <div className="absolute inset-0 bg-black/60" />
           </div>
           <div className="absolute inset-0 flex flex-col items-center justify-center text-center p-4">
-            <div className="bg-black/30 backdrop-blur-sm p-6 md:p-10 rounded-lg">
+            <div className="bg-black/30 backdrop-blur-sm p-6 md:p-10 rounded-lg animate-float">
               <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight font-headline">
                 Barpeta Badminton Association
               </h1>
