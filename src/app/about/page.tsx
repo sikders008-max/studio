@@ -25,7 +25,7 @@ const teamMembers = [
     hint: "portrait professional"
   },
   {
-    name: "Mary Williams",
+    name: "Mangal Das",
     role: "Treasurer",
     imageUrl: "https://placehold.co/400x400.png",
     bio: "Mary ensures the financial health of our association, managing funds with transparency and care.",
