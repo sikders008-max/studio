@@ -8,7 +8,6 @@ import { Menu, X } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
-import { Logo } from "./icons/logo"
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -40,7 +39,7 @@ export default function Header() {
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 items-center">
         <Link href="/" className="mr-6 flex items-center space-x-2">
-          <Logo className="h-10 text-primary" />
+          <span className="font-bold text-primary">BBA</span>
         </Link>
         <nav className="hidden md:flex flex-1 items-center space-x-6">
           {navLinks.map((link) => (
@@ -62,7 +61,7 @@ export default function Header() {
               <div className="flex flex-col h-full">
                 <div className="flex items-center justify-between p-4 border-b">
                    <Link href="/" className="flex items-center space-x-2" onClick={() => setIsMobileMenuOpen(false)}>
-                    <Logo className="h-10 text-primary" />
+                    <span className="font-bold text-primary">BBA</span>
                   </Link>
                   <Button variant="ghost" onClick={() => setIsMobileMenuOpen(false)}>
                     <X className="h-6 w-6" />

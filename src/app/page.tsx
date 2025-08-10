@@ -13,7 +13,6 @@ import Autoplay from "embla-carousel-autoplay"
 import Fade from "embla-carousel-fade"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Trophy, Users, Calendar } from "lucide-react"
-import { Logo } from "@/components/icons/logo"
 
 export default function Home() {
   const plugin = React.useRef(
@@ -94,9 +93,9 @@ export default function Home() {
 
         <section id="welcome" className="py-16 md:py-24 bg-background">
           <div className="container mx-auto px-4">
-            <div className="flex items-center justify-center mb-8">
-              <Logo className="h-16 text-primary" />
-            </div>
+            <h2 className="section-title mb-8">
+              Welcome to the BBA
+            </h2>
             <p className="mt-4 max-w-3xl mx-auto text-center text-lg text-muted-foreground">
               The Barpeta Badminton Association (BBA) is dedicated to promoting the sport of badminton in our community. We provide a platform for players of all ages and skill levels to learn, compete, and grow together. Our state-of-the-art facilities and experienced coaches are here to help you achieve your goals.
             </p>

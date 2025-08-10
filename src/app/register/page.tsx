@@ -23,7 +23,6 @@ import { cn } from "@/lib/utils"
 import { format } from "date-fns"
 import { useToast } from "@/hooks/use-toast"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
-import { Logo } from "@/components/icons/logo"
 
 const formSchema = z.object({
   fullName: z.string().min(2, "Full name must be at least 2 characters."),
@@ -70,10 +69,7 @@ export default function RegisterPage() {
     <div className="container mx-auto px-4 py-16">
         <Card className="max-w-4xl mx-auto shadow-xl">
             <CardHeader className="text-center">
-                 <div className="flex items-center justify-center mb-4">
-                    <Logo className="h-12 text-primary mr-3" />
-                    <CardTitle className="section-title">Student Registration</CardTitle>
-                </div>
+                <CardTitle className="section-title">Student Registration</CardTitle>
                 <CardDescription className="text-lg text-muted-foreground">
                     Complete the form below to register a new student with the Barpeta Badminton Association.
                 </CardDescription>

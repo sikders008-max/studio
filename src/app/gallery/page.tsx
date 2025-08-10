@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image"
-import { Logo } from "@/components/icons/logo";
 
 const galleryImages = [
   { src: "https://placehold.co/500x700.png", alt: "Player serves during a match", hint: "badminton serve" },
@@ -22,10 +21,7 @@ export default function GalleryPage() {
   return (
     <div className="container mx-auto px-4 py-16">
       <header className="text-center mb-16">
-        <div className="flex items-center justify-center mb-4">
-            <Logo className="h-10 text-primary mr-3" />
-            <h1 className="section-title">Event Gallery</h1>
-        </div>
+        <h1 className="section-title">Event Gallery</h1>
         <p className="mt-4 max-w-3xl mx-auto text-lg text-muted-foreground">
           A glimpse into the action, community, and memorable moments from our events.
         </p>

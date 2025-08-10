@@ -4,7 +4,6 @@
 import { Mail, MapPin, Phone, User, Building } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
-import { Logo } from "@/components/icons/logo";
 
 const coaches = [
   {
@@ -34,10 +33,7 @@ export default function ContactPage() {
   return (
     <div className="container mx-auto px-4 py-16">
       <header className="text-center mb-16">
-        <div className="flex items-center justify-center mb-4">
-            <Logo className="h-10 text-primary mr-3" />
-            <h1 className="section-title">Get In Touch</h1>
-        </div>
+        <h1 className="section-title">Get In Touch</h1>
         <p className="mt-4 max-w-3xl mx-auto text-lg text-muted-foreground">
           We're here to help. Reach out to us with any questions or for more information about our programs.
         </p>
