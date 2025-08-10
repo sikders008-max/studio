@@ -51,7 +51,7 @@ export default function AboutPage() {
   return (
     <div className="container mx-auto px-4 py-16">
       <header className="text-center mb-16">
-        <h1 className="section-title">About Our Association</h1>
+        <h1 className="section-title">About<br />Our<br />Association</h1>
         <p className="mt-4 max-w-3xl mx-auto text-lg text-muted-foreground">
           Learn about our mission, vision, and the dedicated team behind the Barpeta Badminton Association.
         </p>
