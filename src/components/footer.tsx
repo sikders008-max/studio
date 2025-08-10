@@ -28,7 +28,7 @@ export default function Footer() {
             <h3 className="font-semibold text-foreground mb-4 font-headline">Follow Us</h3>
             <div className="flex justify-center md:justify-start space-x-4">
               <Button variant="ghost" size="icon" asChild>
-                <a href="#" aria-label="Facebook">
+                <a href="https://www.facebook.com/profile.php?id=100063953925903" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
                   <Facebook className="h-5 w-5 text-muted-foreground hover:text-primary" />
                 </a>
               </Button>
