@@ -37,9 +37,10 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-16 items-center">
-        <Link href="/" className="mr-6 flex items-center space-x-2">
+      <div className="container flex h-20 items-center">
+        <Link href="/" className="mr-6 flex flex-col">
           <span className="font-bold text-primary uppercase">Barpeta Badminton Association</span>
+          <span className="text-xs text-muted-foreground">Registration Number : RS/BAR/237/RFSRS/202504744 of 2025-26 under Act XXI of 1860</span>
         </Link>
         <nav className="hidden md:flex flex-1 items-center space-x-6">
           {navLinks.map((link) => (
@@ -59,11 +60,12 @@ export default function Header() {
             </SheetTrigger>
             <SheetContent side="left">
               <div className="flex flex-col h-full">
-                <div className="flex items-center justify-between p-4 border-b">
-                   <Link href="/" className="flex items-center space-x-2" onClick={() => setIsMobileMenuOpen(false)}>
+                <div className="p-4 border-b">
+                   <Link href="/" className="flex flex-col" onClick={() => setIsMobileMenuOpen(false)}>
                     <span className="font-bold text-primary uppercase">Barpeta Badminton Association</span>
+                    <span className="text-xs text-muted-foreground">Registration Number : RS/BAR/237/RFSRS/202504744 of 2025-26 under Act XXI of 1860</span>
                   </Link>
-                  <Button variant="ghost" onClick={() => setIsMobileMenuOpen(false)}>
+                  <Button variant="ghost" onClick={() => setIsMobileMenuOpen(false)} className="absolute right-4 top-4">
                     <X className="h-6 w-6" />
                     <span className="sr-only">Close menu</span>
                   </Button>
