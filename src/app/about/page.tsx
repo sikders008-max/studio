@@ -61,7 +61,7 @@ export default function AboutPage() {
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="relative aspect-video rounded-lg overflow-hidden shadow-lg">
             <Image
-              src="https://www.collegebatch.com/static/clg-gallery/barpeta-girls-college-barpeta-328509.jpg"
+              src="https://scontent.fgau1-5.fna.fbcdn.net/v/t39.30808-6/505713886_24078957868407623_2606242472441383989_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=127cfc&_nc_ohc=aeDi11niWC8Q7kNvwHmPyAW&_nc_oc=AdnViCTDXOeGAm3uoKQttZp9akR5tC85D2darYnxMa1zDy9bBk4-zCR_Kk9pCA9wZ0c&_nc_zt=23&_nc_ht=scontent.fgau1-5.fna&_nc_gid=XBp3q1h2pmWgSrYfRX-3-w&oh=00_AfXtBqLamLG_oMvUi1y2mULQVHlWTSMJ_UY7EaafYUegow&oe=689E1A12"
               alt="Group of badminton players"
               fill
               className="object-cover"
