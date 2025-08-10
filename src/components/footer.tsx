@@ -12,7 +12,7 @@ export default function Footer() {
                 <span className="font-bold text-lg text-primary">Barpeta Badminton Association</span>
             </Link>
             <p className="text-muted-foreground text-sm">
-              Promoting excellence and community in badminton since 2024.
+              Promoting excellence and community in badminton since 2018.
             </p>
           </div>
           <div>
