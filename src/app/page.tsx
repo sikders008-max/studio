@@ -3,27 +3,11 @@
 import * as React from "react"
 import Image from "next/image"
 import Link from "next/link"
-import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-} from "@/components/ui/carousel"
 import { Button } from "@/components/ui/button"
-import Autoplay from "embla-carousel-autoplay"
-import Fade from "embla-carousel-fade"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Trophy, Users, Calendar } from "lucide-react"
 
 export default function Home() {
-  const plugin = React.useRef(
-    Autoplay({ delay: 5000, stopOnInteraction: true })
-  )
-
-  const heroImages = [
-    { src: "https://placehold.co/1600x800.png", alt: "Badminton player hitting a shuttlecock", hint: "badminton action" },
-    { src: "https://placehold.co/1600x800.png", alt: "Close up of a shuttlecock on a racket", hint: "badminton sport" },
-    { src: "https://placehold.co/1600x800.png", alt: "An empty badminton court", hint: "badminton court" },
-  ];
 
   const features = [
     {
@@ -47,30 +31,17 @@ export default function Home() {
     <div className="flex flex-col min-h-screen">
       <main className="flex-grow">
         <section className="relative w-full h-[60vh] md:h-[80vh] text-white">
-          <Carousel
-            plugins={[plugin.current, Fade()]}
-            className="w-full h-full"
-            onMouseEnter={plugin.current.stop}
-            onMouseLeave={plugin.current.reset}
-          >
-            <CarouselContent className="h-full">
-              {heroImages.map((image, index) => (
-                <CarouselItem key={index} className="h-full">
-                  <div className="relative w-full h-full">
-                    <Image
-                      src={image.src}
-                      alt={image.alt}
-                      fill
-                      className="object-cover"
-                      priority={index === 0}
-                      data-ai-hint={image.hint}
-                    />
-                    <div className="absolute inset-0 bg-black/50" />
-                  </div>
-                </CarouselItem>
-              ))}
-            </CarouselContent>
-          </Carousel>
+          <div className="absolute inset-0">
+            <Image
+              src="https://scontent.fgau1-4.fna.fbcdn.net/v/t39.30808-6/529860788_1978142779699265_7552930299614836519_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=127cfc&_nc_ohc=qnFMhxwkhjwQ7kNvwHWFQAS&_nc_oc=AdlkkuNAgofzJahzhVzSiGf6V4qOJosbU0oIos4Gx5TfudeuCE8It8VYPsDdhiecbGI&_nc_zt=23&_nc_ht=scontent.fgau1-4.fna&_nc_gid=mEfxLxWsVUjFc4EB2PwBPw&oh=00_AfWm54AjjG17oEPVBmb5QxH5MvEF6x5xn1YidGu2OLvKbg&oe=689E1751"
+              alt="Badminton players at an event"
+              fill
+              className="object-cover"
+              priority
+              data-ai-hint="badminton players event"
+            />
+            <div className="absolute inset-0 bg-black/60" />
+          </div>
           <div className="absolute inset-0 flex flex-col items-center justify-center text-center p-4">
             <div className="bg-black/30 backdrop-blur-sm p-6 md:p-10 rounded-lg">
               <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight font-headline">
