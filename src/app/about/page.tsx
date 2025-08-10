@@ -18,7 +18,7 @@ const teamMembers = [
     hint: "portrait professional"
   },
   {
-    name: "Peter Jones",
+    name: "Arup Kr Das",
     role: "Secretary",
     imageUrl: "https://placehold.co/400x400.png",
     bio: "With national-level coaching certification, Peter is committed to nurturing the next generation of badminton stars.",
