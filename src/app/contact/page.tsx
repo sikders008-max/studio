@@ -22,6 +22,7 @@ const coaches = [
 const management = {
   name: "Mr Das",
   phone: "+91 97061 18309",
+  address: "Vill-Krishna Nagar, Sundaridia, P.O. & Dist-Barpeta, State-Assam",
 };
 
 const general = {
@@ -81,6 +82,10 @@ export default function ContactPage() {
                 <div className="flex items-center">
                     <Phone className="h-5 w-5 mr-3 text-accent" />
                     <a href={`tel:${management.phone.replace(/\s/g, '')}`} className="hover:underline text-primary">{management.phone}</a>
+                </div>
+                <div className="flex items-start">
+                    <MapPin className="h-5 w-5 mr-3 mt-1 flex-shrink-0 text-accent" />
+                    <span>{management.address}</span>
                 </div>
             </CardContent>
         </Card>
