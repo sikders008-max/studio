@@ -6,7 +6,7 @@ const teamMembers = [
   {
     name: "Diabakar Bharali",
     role: "President",
-    imageUrl: "https://placehold.co/400x400.png",
+    imageUrl: "https://scontent.fgau1-4.fna.fbcdn.net/v/t1.6435-9/31052217_131499371037856_1205173449664757760_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=y3PKhVyKefQQ7kNvwGQWH6D&_nc_oc=AdkYZVSi37GWi7Pe2K_ULBmm8Q1bGs7OuMx4fB7ONU0QbBuRve1g7EgBM8hhdr329rs&_nc_zt=23&_nc_ht=scontent.fgau1-4.fna&_nc_gid=4pAr3_2tdo8NMTxy8t2vTg&oh=00_AfW3XKDMq6LrVjvY6J_cpERgxTRsgI0_Ca0bjcF0OIdSFQ&oe=68BFC8E2",
     bio: "Leading with a passion for the sport, Diabakar is dedicated to steering the association towards new heights and fostering a strong, inclusive community for all badminton lovers.",
     hint: "portrait professional"
   },
