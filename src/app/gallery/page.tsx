@@ -3,11 +3,11 @@
 import Image from "next/image"
 
 const galleryImages = [
-  { src: "https://placehold.co/500x700.png", alt: "Player serves during a match", hint: "badminton serve" },
-  { src: "https://placehold.co/500x500.png", alt: "Team celebrating a win", hint: "badminton team" },
-  { src: "https://placehold.co/500x800.png", alt: "A dramatic lunge for the shuttlecock", hint: "badminton action" },
-  { src: "https://placehold.co/500x600.png", alt: "Doubles partners in sync", hint: "badminton doubles" },
-  { src: "https://placehold.co/500x750.png", alt: "A powerful smash shot", hint: "badminton action" },
+  { src: "https://scontent.fgau1-2.fna.fbcdn.net/v/t39.30808-6/529854607_1978146893032187_6159856744608610916_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=127cfc&_nc_ohc=a6s65glZ22wQ7kNvwEf4nNk&_nc_oc=AdneRfhZAChfcBdK981Ae3GtBuaqabjtK4v-DNtePZraZNTWrpAz24g-Ijjj-UCcnIk&_nc_zt=23&_nc_ht=scontent.fgau1-2.fna&_nc_gid=m1nA7M_ZbRpYUmQGfahN7w&oh=00_AfVGrYu-XvjfHcvjvBbpykGlmN06I3sgSXs8SFVIM8hlzQ&oe=689E38B1", alt: "Player serves during a match", hint: "badminton serve" },
+  { src: "https://scontent.fgau1-2.fna.fbcdn.net/v/t39.30808-6/529684232_1978146973032179_7202470179395044202_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BYk1qHMUdPYQ7kNvwGB6Icn&_nc_oc=AdkbXqbmP949iLspszRqWjgxcttGPM1i5q0Ihha3ztF-z3paCH2rqS7wlHvNhzorGNc&_nc_zt=23&_nc_ht=scontent.fgau1-2.fna&_nc_gid=6-mGdzBi7RnEsfiOfMCJhA&oh=00_AfXlQne2ha3J-Rp_4ljCd58kpEEqULApC0wq6cJHvCbrOQ&oe=689E0FD5", alt: "Team celebrating a win", hint: "badminton team" },
+  { src: "https://scontent.fgau1-3.fna.fbcdn.net/v/t39.30808-6/529718890_1978147019698841_6283044540499315704_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4t4p9ddvROgQ7kNvwHyUq8W&_nc_oc=Adkw_Cpj5saBzIiXpIiGrBewtQxPMeIu2xs4C66zix8aIqTsz8YhE2lBQUi8Qw9vFvw&_nc_zt=23&_nc_ht=scontent.fgau1-3.fna&_nc_gid=cgU-s9yDXjcglhup0aZYRg&oh=00_AfX74B5A7NyN1vcyE8Ant-fvtUNfmZ73DlPKg4vAgaGlNA&oe=689E25C1", alt: "A dramatic lunge for the shuttlecock", hint: "badminton action" },
+  { src: "https://scontent.fgau1-2.fna.fbcdn.net/v/t39.30808-6/529479119_1978147056365504_5513263937236163517_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=127cfc&_nc_ohc=MogY3Nz6_1AQ7kNvwEEbRJD&_nc_oc=AdlcOKtnYtMq2Sp7zSIs-XmjRQvbUn9zOnzUkl7eDVuJrG-6Vf-QhyjCp4cAItvvLqA&_nc_zt=23&_nc_ht=scontent.fgau1-2.fna&_nc_gid=xettDVrrrC23zd7kcnLo6A&oh=00_AfXSJtItU5hVw0onFPJbPVo967CutEqXbaZI7I2zlAs7Zg&oe=689E1CF8", alt: "Doubles partners in sync", hint: "badminton doubles" },
+  { src: "https://scontent.fgau1-5.fna.fbcdn.net/v/t39.30808-6/530226761_1978147266365483_3547063784949078080_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=127cfc&_nc_ohc=bFQjGgR8SwgQ7kNvwE5jgeG&_nc_oc=Adn731Ajm2fkU-3mTgdlvk2oW1fDwTO_bgh8bo0PehjDnMPzLhXjAawozxLIXW_BQbg&_nc_zt=23&_nc_ht=scontent.fgau1-5.fna&_nc_gid=7ybdehfx-rPjRKYQKigHJw&oh=00_AfXn7f67kH-hmGqAXHalAgCjp8UCVxzxfePQf_uSJBEf0A&oe=689E0CD7", alt: "A powerful smash shot", hint: "badminton action" },
   { src: "https://placehold.co/500x550.png", alt: "Junior players in a training session", hint: "badminton coaching" },
   { src: "https://placehold.co/500x650.png", alt: "Audience watching a final match", hint: "badminton tournament" },
   { src: "https://placehold.co/500x850.png", alt: "A player posing with a trophy", hint: "badminton winner" },
