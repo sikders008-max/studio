@@ -19,7 +19,7 @@ const teamMembers = [
   },
   {
     name: "Peter Jones",
-    role: "Head Coach",
+    role: "Secretary",
     imageUrl: "https://placehold.co/400x400.png",
     bio: "With national-level coaching certification, Peter is committed to nurturing the next generation of badminton stars.",
     hint: "portrait professional"
