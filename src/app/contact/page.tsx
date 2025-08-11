@@ -5,7 +5,7 @@ import { Mail, MapPin, Phone, User, Building } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
 
-const coaches = [
+const managementTeam = [
   {
     name: "Angshuman Bharali",
     phone: "+91 84730 52924",
@@ -86,24 +86,24 @@ export default function ContactPage() {
             </CardContent>
         </Card>
 
-        {/* Coaches Cards */}
-        {coaches.map((coach, index) => (
+        {/* Management Team Cards */}
+        {managementTeam.map((member, index) => (
              <Card key={index} className="transform transition-transform duration-300 hover:-translate-y-2 hover:shadow-xl">
              <CardHeader>
                  <CardTitle className="flex items-center text-2xl font-headline">
                     <User className="mr-3 h-7 w-7 text-primary" />
-                     Coach
+                     Management Team
                  </CardTitle>
              </CardHeader>
              <CardContent className="space-y-4 text-muted-foreground">
-                 <p className="font-semibold text-lg text-foreground">{coach.name}</p>
+                 <p className="font-semibold text-lg text-foreground">{member.name}</p>
                  <div className="flex items-center">
                      <Phone className="h-5 w-5 mr-3 text-accent" />
-                     <a href={`tel:${coach.phone.replace(/\s/g, '')}`} className="hover:underline text-primary">{coach.phone}</a>
+                     <a href={`tel:${member.phone.replace(/\s/g, '')}`} className="hover:underline text-primary">{member.phone}</a>
                  </div>
                  <div className="flex items-start">
                     <MapPin className="h-5 w-5 mr-3 mt-1 flex-shrink-0 text-accent" />
-                    <span>{coach.address}</span>
+                    <span>{member.address}</span>
                 </div>
              </CardContent>
          </Card>
